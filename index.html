@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BringaBanda – Dokumentáció</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e6e8ec;
+      --muted: #a2a9b6;
+      --accent: #4ea8de;
+      --border: #272c37;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 26px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; }
+    p { color: var(--muted); margin: 0 0 22px; }
+    .links { display: grid; gap: 12px; }
+    a.btn {
+      display: block;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.btn:hover { border-color: var(--accent); color: var(--accent); }
+    .mail { margin-top: 24px; font-size: 0.95rem; color: var(--muted); }
+    .mail a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BringaBanda</h1>
+    <p>Hivatalos oldalak és dokumentáció · Legal &amp; Support</p>
+    <div class="links">
+      <a class="btn" href="privacy.html">Adatvédelmi tájékoztató / Privacy Policy</a>
+      <a class="btn" href="support.html">Támogatás / Support</a>
+    </div>
+    <p class="mail">Kapcsolat / Contact: <a href="mailto:bringabanda@icloud.com">bringabanda@icloud.com</a></p>
+  </main>
+</body>
+</html>
